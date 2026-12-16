@@ -63,6 +63,9 @@ footer {
 .card {
   border-radius: 0;
 }
+.card:hover{
+  background-color: blue;
+}
 
 #page-top {
   width: 40px;
